@@ -1,7 +1,7 @@
 [
   {
     "year": "1956",
-    "player": "Stanley Matthews",
+    "player": "Stanley Matthews†",
     "placement": 1,
     "team": "Blackpool",
     "award": "Ballon d'Or Win"
@@ -22,7 +22,7 @@
   },
   {
     "year": "1957",
-    "player": "Alfredo Di Stéfano (1)",
+    "player": "Alfredo Di Stéfano† (1)",
     "placement": 1,
     "team": "Real Madrid",
     "award": "Ballon d'Or Win"
@@ -36,7 +36,7 @@
   },
   {
     "year": "1958",
-    "player": "Raymond Kopa",
+    "player": "Raymond Kopa†",
     "placement": 1,
     "team": "Real Madrid",
     "award": "Ballon d'Or Win"
@@ -57,7 +57,7 @@
   },
   {
     "year": "1959",
-    "player": "Alfredo Di Stéfano (2)",
+    "player": "Alfredo Di Stéfano† (2)",
     "placement": 1,
     "team": "Real Madrid",
     "award": "Ballon d'Or Win"
@@ -337,7 +337,7 @@
   },
   {
     "year": "1973",
-    "player": "Johan Cruyff (2)",
+    "player": "Johan Cruyff† (2)",
     "placement": 1,
     "team": "Barcelona",
     "award": "Ballon d'Or Win"
@@ -358,7 +358,7 @@
   },
   {
     "year": "1974",
-    "player": "Johan Cruyff (3)",
+    "player": "Johan Cruyff† (3)",
     "placement": 1,
     "team": "Barcelona",
     "award": "Ballon d'Or Win"
@@ -589,7 +589,7 @@
   },
   {
     "year": "1985",
-    "player": "Michel Platini (3)",
+    "player": "Michel Platini† (3)",
     "placement": 1,
     "team": "Juventus",
     "award": "Ballon d'Or Win"
@@ -722,7 +722,7 @@
   },
   {
     "year": "1992",
-    "player": "Marco van Basten (3)",
+    "player": "Marco van Basten† (3)",
     "placement": 1,
     "team": "Milan",
     "award": "Ballon d'Or Win"
@@ -1121,7 +1121,7 @@
   },
   {
     "year": "2011",
-    "player": "Lionel Messi (3)",
+    "player": "Lionel Messi† (3)",
     "placement": 1,
     "team": "Barcelona",
     "award": "Ballon d'Or Win"
@@ -1142,7 +1142,7 @@
   },
   {
     "year": "2012",
-    "player": "Lionel Messi (4)",
+    "player": "Lionel Messi† (4)",
     "placement": 1,
     "team": "Barcelona",
     "award": "Ballon d'Or Win"
@@ -1205,7 +1205,7 @@
   },
   {
     "year": "2015",
-    "player": "Lionel Messi (5)",
+    "player": "Lionel Messi† (5)",
     "placement": 1,
     "team": "Barcelona",
     "award": "Ballon d'Or Win"
@@ -1247,7 +1247,7 @@
   },
   {
     "year": "2017",
-    "player": "Cristiano Ronaldo (5)",
+    "player": "Cristiano Ronaldo† (5)",
     "placement": 1,
     "team": "Real Madrid",
     "award": "Ballon d'Or Win"
@@ -1289,7 +1289,7 @@
   },
   {
     "year": "2019",
-    "player": "Lionel Messi (6)",
+    "player": "Lionel Messi† (6)",
     "placement": 1,
     "team": "Barcelona",
     "award": "Ballon d'Or Win"
@@ -1310,7 +1310,7 @@
   },
   {
     "year": "2021",
-    "player": "Lionel Messi (7)",
+    "player": "Lionel Messi† (7)",
     "placement": 1,
     "team": "Paris Saint-Germain",
     "award": "Ballon d'Or Win"
@@ -1352,7 +1352,7 @@
   },
   {
     "year": "2023",
-    "player": "Lionel Messi (8)",
+    "player": "Lionel Messi† (8)",
     "placement": 1,
     "team": "Inter Miami",
     "award": "Ballon d'Or Win"
@@ -1415,9 +1415,23 @@
   },
   {
     "year": "2026",
-    "player": "To be announced on 26 October 2026",
+    "player": "Harry Kane",
     "placement": 1,
-    "team": "",
+    "team": "Bayern Munich",
     "award": "Ballon d'Or Win"
+  },
+  {
+    "year": "2026",
+    "player": "Kylian Mbappé",
+    "placement": 2,
+    "team": "Real Madrid",
+    "award": "Ballon d'Or 2nd Place"
+  },
+  {
+    "year": "2026",
+    "player": "Lamine Yamal",
+    "placement": 3,
+    "team": "Barcelona",
+    "award": "Ballon d'Or 3rd Place"
   }
 ]

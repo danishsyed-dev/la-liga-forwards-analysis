@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-10-01 09:44:48",
-    "total_players": 166,
+    "last_updated": "2026-11-01 10:01:23",
+    "total_players": 173,
     "sources": {
       "stats": "FBref.com (Sports Reference / StatsBomb)",
       "awards": "Wikipedia"
@@ -380,9 +380,7 @@
         }
       ],
       "career_awards": [
-        "Ballon d'Or 2nd Place",
-        "Ballon d'Or Win",
-        "Ballon d'Or Win"
+        "Ballon d'Or 2nd Place"
       ],
       "total_la_liga_titles": 1,
       "total_champions_league_titles": 0
@@ -1566,16 +1564,10 @@
         "Ballon d'Or 2nd Place",
         "Ballon d'Or Win",
         "Ballon d'Or Win",
-        "Ballon d'Or Win",
-        "Ballon d'Or Win",
         "Ballon d'Or 2nd Place",
         "Ballon d'Or 2nd Place",
-        "Ballon d'Or Win",
         "Ballon d'Or 2nd Place",
-        "Ballon d'Or 2nd Place",
-        "Ballon d'Or Win",
-        "Ballon d'Or Win",
-        "Ballon d'Or Win"
+        "Ballon d'Or 2nd Place"
       ],
       "total_la_liga_titles": 1,
       "total_champions_league_titles": 0
@@ -1613,7 +1605,6 @@
         "Ballon d'Or Win",
         "Ballon d'Or Win",
         "Ballon d'Or 2nd Place",
-        "Ballon d'Or Win",
         "Ballon d'Or Win",
         "Ballon d'Or 2nd Place",
         "Ballon d'Or 3rd Place"
@@ -1773,12 +1764,13 @@
         }
       ],
       "career_awards": [
-        "Ballon d'Or 3rd Place"
+        "Ballon d'Or 3rd Place",
+        "Ballon d'Or 2nd Place"
       ],
       "total_la_liga_titles": 0,
       "total_champions_league_titles": 0
     },
-    "Stanley Matthews": {
+    "Stanley Matthews†": {
       "career_goals": 0,
       "team": "Blackpool",
       "teams": [
@@ -1804,8 +1796,23 @@
       "seasons": [],
       "career_awards": [
         "Ballon d'Or 3rd Place",
-        "Ballon d'Or Win",
         "Ballon d'Or 2nd Place"
+      ],
+      "total_la_liga_titles": 0,
+      "total_champions_league_titles": 0
+    },
+    "Alfredo Di Stéfano† (1)": {
+      "career_goals": 0,
+      "team": "Real Madrid",
+      "teams": [
+        "Real Madrid"
+      ],
+      "position": "",
+      "nationality": "",
+      "seasons": [],
+      "career_awards": [
+        "Ballon d'Or Win",
+        "Ballon d'Or Win"
       ],
       "total_la_liga_titles": 0,
       "total_champions_league_titles": 0
@@ -1821,6 +1828,21 @@
       "seasons": [],
       "career_awards": [
         "Ballon d'Or 2nd Place"
+      ],
+      "total_la_liga_titles": 0,
+      "total_champions_league_titles": 0
+    },
+    "Raymond Kopa†": {
+      "career_goals": 0,
+      "team": "Real Madrid",
+      "teams": [
+        "Real Madrid"
+      ],
+      "position": "",
+      "nationality": "",
+      "seasons": [],
+      "career_awards": [
+        "Ballon d'Or Win"
       ],
       "total_la_liga_titles": 0,
       "total_champions_league_titles": 0
@@ -2194,8 +2216,6 @@
       "seasons": [],
       "career_awards": [
         "Ballon d'Or Win",
-        "Ballon d'Or Win",
-        "Ballon d'Or Win",
         "Ballon d'Or 3rd Place"
       ],
       "total_la_liga_titles": 0,
@@ -2212,6 +2232,22 @@
       "seasons": [],
       "career_awards": [
         "Ballon d'Or 2nd Place"
+      ],
+      "total_la_liga_titles": 0,
+      "total_champions_league_titles": 0
+    },
+    "Johan Cruyff† (2)": {
+      "career_goals": 0,
+      "team": "Barcelona",
+      "teams": [
+        "Barcelona"
+      ],
+      "position": "",
+      "nationality": "",
+      "seasons": [],
+      "career_awards": [
+        "Ballon d'Or Win",
+        "Ballon d'Or Win"
       ],
       "total_la_liga_titles": 0,
       "total_champions_league_titles": 0
@@ -2337,7 +2373,6 @@
       "career_awards": [
         "Ballon d'Or 3rd Place",
         "Ballon d'Or 3rd Place",
-        "Ballon d'Or Win",
         "Ballon d'Or Win",
         "Ballon d'Or Win"
       ],
@@ -2499,6 +2534,21 @@
       "total_la_liga_titles": 0,
       "total_champions_league_titles": 0
     },
+    "Michel Platini† (3)": {
+      "career_goals": 0,
+      "team": "Juventus",
+      "teams": [
+        "Juventus"
+      ],
+      "position": "",
+      "nationality": "",
+      "seasons": [],
+      "career_awards": [
+        "Ballon d'Or Win"
+      ],
+      "total_la_liga_titles": 0,
+      "total_champions_league_titles": 0
+    },
     "Igor Belanov": {
       "career_goals": 0,
       "team": "Dynamo Kyiv",
@@ -2570,7 +2620,6 @@
       "nationality": "",
       "seasons": [],
       "career_awards": [
-        "Ballon d'Or Win",
         "Ballon d'Or Win",
         "Ballon d'Or Win"
       ],
@@ -2658,6 +2707,21 @@
       "team": "Marseille",
       "teams": [
         "Marseille"
+      ],
+      "position": "",
+      "nationality": "",
+      "seasons": [],
+      "career_awards": [
+        "Ballon d'Or Win"
+      ],
+      "total_la_liga_titles": 0,
+      "total_champions_league_titles": 0
+    },
+    "Marco van Basten† (3)": {
+      "career_goals": 0,
+      "team": "Milan",
+      "teams": [
+        "Milan"
       ],
       "position": "",
       "nationality": "",
@@ -3162,6 +3226,26 @@
       "total_la_liga_titles": 0,
       "total_champions_league_titles": 0
     },
+    "Lionel Messi† (3)": {
+      "career_goals": 0,
+      "team": "Barcelona",
+      "teams": [
+        "Barcelona"
+      ],
+      "position": "",
+      "nationality": "",
+      "seasons": [],
+      "career_awards": [
+        "Ballon d'Or Win",
+        "Ballon d'Or Win",
+        "Ballon d'Or Win",
+        "Ballon d'Or Win",
+        "Ballon d'Or Win",
+        "Ballon d'Or Win"
+      ],
+      "total_la_liga_titles": 0,
+      "total_champions_league_titles": 0
+    },
     "Franck Ribéry": {
       "career_goals": 0,
       "team": "Bayern Munich",
@@ -3220,6 +3304,21 @@
       "career_awards": [
         "Ballon d'Or 3rd Place",
         "Ballon d'Or 3rd Place"
+      ],
+      "total_la_liga_titles": 0,
+      "total_champions_league_titles": 0
+    },
+    "Cristiano Ronaldo† (5)": {
+      "career_goals": 0,
+      "team": "Real Madrid",
+      "teams": [
+        "Real Madrid"
+      ],
+      "position": "",
+      "nationality": "",
+      "seasons": [],
+      "career_awards": [
+        "Ballon d'Or Win"
       ],
       "total_la_liga_titles": 0,
       "total_champions_league_titles": 0
@@ -3384,7 +3483,8 @@
       "nationality": "",
       "seasons": [],
       "career_awards": [
-        "Ballon d'Or 2nd Place"
+        "Ballon d'Or 2nd Place",
+        "Ballon d'Or 3rd Place"
       ],
       "total_la_liga_titles": 0,
       "total_champions_league_titles": 0
@@ -3404,10 +3504,12 @@
       "total_la_liga_titles": 0,
       "total_champions_league_titles": 0
     },
-    "To be announced on 26 October 2026": {
+    "Harry Kane": {
       "career_goals": 0,
-      "team": "",
-      "teams": [],
+      "team": "Bayern Munich",
+      "teams": [
+        "Bayern Munich"
+      ],
       "position": "",
       "nationality": "",
       "seasons": [],
