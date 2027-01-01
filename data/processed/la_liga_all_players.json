@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-01 20:21:01",
+    "last_updated": "2027-01-01 10:38:26",
     "total_players": 173,
     "sources": {
       "stats": "FBref.com (Sports Reference / StatsBomb)",
@@ -56,13 +56,15 @@
           "awards": [
             "La Liga Golden Boot"
           ],
-          "team_achievements": [],
+          "team_achievements": [
+            "La Liga Title"
+          ],
           "cup_final_winner": false,
           "cl_achievements": []
         }
       ],
       "career_awards": [],
-      "total_la_liga_titles": 0,
+      "total_la_liga_titles": 1,
       "total_champions_league_titles": 0
     },
     "Bata": {
@@ -84,13 +86,15 @@
           "awards": [
             "La Liga Golden Boot"
           ],
-          "team_achievements": [],
+          "team_achievements": [
+            "La Liga Title"
+          ],
           "cup_final_winner": false,
           "cl_achievements": []
         }
       ],
       "career_awards": [],
-      "total_la_liga_titles": 0,
+      "total_la_liga_titles": 1,
       "total_champions_league_titles": 0
     },
     "Manuel Olivares": {
@@ -224,13 +228,15 @@
           "awards": [
             "La Liga Golden Boot"
           ],
-          "team_achievements": [],
+          "team_achievements": [
+            "La Liga Title"
+          ],
           "cup_final_winner": false,
           "cl_achievements": []
         }
       ],
       "career_awards": [],
-      "total_la_liga_titles": 0,
+      "total_la_liga_titles": 1,
       "total_champions_league_titles": 0
     },
     "Mariano Martín": {
@@ -336,13 +342,15 @@
           "awards": [
             "La Liga Golden Boot"
           ],
-          "team_achievements": [],
+          "team_achievements": [
+            "La Liga Title"
+          ],
           "cup_final_winner": false,
           "cl_achievements": []
         }
       ],
       "career_awards": [],
-      "total_la_liga_titles": 0,
+      "total_la_liga_titles": 1,
       "total_champions_league_titles": 0
     },
     "Alfredo Di Stéfano": {
@@ -364,7 +372,9 @@
           "awards": [
             "La Liga Golden Boot"
           ],
-          "team_achievements": [],
+          "team_achievements": [
+            "La Liga Title"
+          ],
           "cup_final_winner": false,
           "cl_achievements": []
         }
@@ -372,7 +382,7 @@
       "career_awards": [
         "Ballon d'Or 2nd Place"
       ],
-      "total_la_liga_titles": 0,
+      "total_la_liga_titles": 1,
       "total_champions_league_titles": 0
     },
     "Juan Arza": {
@@ -648,7 +658,9 @@
           "awards": [
             "La Liga Golden Boot"
           ],
-          "team_achievements": [],
+          "team_achievements": [
+            "La Liga Title"
+          ],
           "cup_final_winner": false,
           "cl_achievements": []
         }
@@ -656,7 +668,7 @@
       "career_awards": [
         "Ballon d'Or 3rd Place"
       ],
-      "total_la_liga_titles": 0,
+      "total_la_liga_titles": 1,
       "total_champions_league_titles": 0
     },
     "José Eulogio Gárate": {
@@ -706,13 +718,15 @@
           "awards": [
             "La Liga Golden Boot"
           ],
-          "team_achievements": [],
+          "team_achievements": [
+            "La Liga Title"
+          ],
           "cup_final_winner": false,
           "cl_achievements": []
         }
       ],
       "career_awards": [],
-      "total_la_liga_titles": 0,
+      "total_la_liga_titles": 1,
       "total_champions_league_titles": 0
     },
     "Carles Rexach": {
@@ -1159,13 +1173,15 @@
           "awards": [
             "La Liga Golden Boot"
           ],
-          "team_achievements": [],
+          "team_achievements": [
+            "La Liga Title"
+          ],
           "cup_final_winner": false,
           "cl_achievements": []
         }
       ],
       "career_awards": [],
-      "total_la_liga_titles": 0,
+      "total_la_liga_titles": 1,
       "total_champions_league_titles": 0
     },
     "Iván Zamorano": {
@@ -1187,13 +1203,15 @@
           "awards": [
             "La Liga Golden Boot"
           ],
-          "team_achievements": [],
+          "team_achievements": [
+            "La Liga Title"
+          ],
           "cup_final_winner": false,
           "cl_achievements": []
         }
       ],
       "career_awards": [],
-      "total_la_liga_titles": 0,
+      "total_la_liga_titles": 1,
       "total_champions_league_titles": 0
     },
     "Juan Antonio Pizzi": {
@@ -1446,13 +1464,15 @@
           "awards": [
             "La Liga Golden Boot"
           ],
-          "team_achievements": [],
+          "team_achievements": [
+            "La Liga Title"
+          ],
           "cup_final_winner": false,
           "cl_achievements": []
         }
       ],
       "career_awards": [],
-      "total_la_liga_titles": 0,
+      "total_la_liga_titles": 1,
       "total_champions_league_titles": 0
     },
     "Ruud van Nistelrooy": {
@@ -1474,13 +1494,15 @@
           "awards": [
             "La Liga Golden Boot"
           ],
-          "team_achievements": [],
+          "team_achievements": [
+            "La Liga Title"
+          ],
           "cup_final_winner": false,
           "cl_achievements": []
         }
       ],
       "career_awards": [],
-      "total_la_liga_titles": 0,
+      "total_la_liga_titles": 1,
       "total_champions_league_titles": 0
     },
     "Dani Güiza": {
@@ -1530,7 +1552,9 @@
           "awards": [
             "La Liga Golden Boot"
           ],
-          "team_achievements": [],
+          "team_achievements": [
+            "La Liga Title"
+          ],
           "cup_final_winner": false,
           "cl_achievements": []
         }
@@ -1545,7 +1569,7 @@
         "Ballon d'Or 2nd Place",
         "Ballon d'Or 2nd Place"
       ],
-      "total_la_liga_titles": 0,
+      "total_la_liga_titles": 1,
       "total_champions_league_titles": 0
     },
     "Cristiano Ronaldo": {
@@ -1607,7 +1631,9 @@
           "awards": [
             "La Liga Golden Boot"
           ],
-          "team_achievements": [],
+          "team_achievements": [
+            "La Liga Title"
+          ],
           "cup_final_winner": false,
           "cl_achievements": []
         }
@@ -1618,7 +1644,7 @@
         "Ballon d'Or 2nd Place",
         "Ballon d'Or 3rd Place"
       ],
-      "total_la_liga_titles": 0,
+      "total_la_liga_titles": 1,
       "total_champions_league_titles": 0
     },
     "Karim Benzema": {
@@ -1640,7 +1666,9 @@
           "awards": [
             "La Liga Golden Boot"
           ],
-          "team_achievements": [],
+          "team_achievements": [
+            "La Liga Title"
+          ],
           "cup_final_winner": false,
           "cl_achievements": []
         }
@@ -1648,7 +1676,7 @@
       "career_awards": [
         "Ballon d'Or Win"
       ],
-      "total_la_liga_titles": 0,
+      "total_la_liga_titles": 1,
       "total_champions_league_titles": 0
     },
     "Robert Lewandowski": {
@@ -1670,7 +1698,9 @@
           "awards": [
             "La Liga Golden Boot"
           ],
-          "team_achievements": [],
+          "team_achievements": [
+            "La Liga Title"
+          ],
           "cup_final_winner": false,
           "cl_achievements": []
         }
@@ -1678,7 +1708,7 @@
       "career_awards": [
         "Ballon d'Or 2nd Place"
       ],
-      "total_la_liga_titles": 0,
+      "total_la_liga_titles": 1,
       "total_champions_league_titles": 0
     },
     "Artem Dovbyk": {
